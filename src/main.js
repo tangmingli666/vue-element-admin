@@ -17,6 +17,7 @@ import router from './router'
 import './icons' // icon
 import './permission' // permission control
 import './utils/error-log' // error log
+import './directives/tableColumnWidth' // 表格列宽记忆指令
 
 import * as filters from './filters' // global filters
 
